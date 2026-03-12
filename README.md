@@ -1,4 +1,4 @@
-# Distributed Rate Limiter 🚦
+# Distributed Rate Limiter 
 
 A **Distributed Rate Limiting System** built using **Python, Flask, and Redis** to control API traffic and prevent abuse in distributed systems.
 
